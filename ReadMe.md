@@ -8,6 +8,9 @@ It helps a recruitment agency screen candidates by:
 - Generating **3–5 targeted technical questions per tech stack item** using an LLM (or mock generator for offline demo).
 - Handling conversation context and gracefully ending when the candidate types exit keywords.
 
+<p align="center">
+  <img src="assets/1.png" alt="App Screenshot" width="600">
+</p>
 ---
 
 ## 🚀 Features
@@ -18,6 +21,9 @@ It helps a recruitment agency screen candidates by:
 - **Exit Handling**: Recognizes `exit`, `quit`, `bye`, `end`, `stop` to gracefully conclude.
 - **Simulated Storage**: Saves anonymized candidate records in `simulated_submissions.json`.
 
+<p align="center">
+  <img src="assets/2.png" alt="App Screenshot" width="600">
+</p>
 ---
 
 ## 🛠️ Installation
